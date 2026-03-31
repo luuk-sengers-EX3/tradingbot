@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.env
+.fernet.key
+kraken_bot.db
+*.db
+.venv/
+node_modules/
+.ruff_cache/
+dist/
+build/
+.pytest_cache/
+htmlcov/
+*.egg-info/
+
+# Claude Code / claude-flow local data
+.claude/
+.claude-flow/
+.swarm/
+.mcp.json

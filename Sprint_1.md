@@ -1,0 +1,6 @@
+1. I want to add a testrun option that will run the bot in test mode. While in testmode, trades are fictional and will allow me to test the bot performance over time.
+2. I want to add the option to change the currency of trades and results. I mainly trade in EURO denomination.
+3. Right now, all the settings are pertaining to one strategy. I want a more flexible approach where I can define the strategy of an individual bot. The Risk Parameters, Strategy Parameters and Trading Configuration become part of an individual bot rather than of the whole system. I therefore need to be able to select individual bots to update their settings
+4. I want to be able to back-test a strategy. I For each bot,  there needs to be a button to click to run a back-test. The backtest should first allow me to set the relevant parameters for the back-test, and then run a simulation of what the result of a strategy would have been over the history as provided in the parameters. 
+5. I've provided the API details for Anthropic and Kraken. The connection test passed. unfortunately, no Market Feed is coming through. please fix
+6. Please create documentation with screenshots using Playwright as to how to use the tool you've built. Place this into a folder in the root called `/instructions`
