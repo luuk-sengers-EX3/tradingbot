@@ -4,6 +4,9 @@ __pycache__/
 .fernet.key
 kraken_bot.db
 *.db
+*.db-shm
+*.db-wal
+.coverage
 .venv/
 node_modules/
 .ruff_cache/
